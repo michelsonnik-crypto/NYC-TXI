@@ -12,5 +12,8 @@ Use the same Google Drive account throughout. Create `MyDrive/NYC_wait_project/a
 | [02_analysis.ipynb](02_analysis.ipynb) | Explore waiting times by day of week and hour. | [Open in Colab](https://colab.research.google.com/github/michelsonnik-crypto/NYC-TXI/blob/main/02_analysis.ipynb) |
 | [03_features.ipynb](03_features.ipynb) | Build lagged features and chronological data splits. | [Open in Colab](https://colab.research.google.com/github/michelsonnik-crypto/NYC-TXI/blob/main/03_features.ipynb) |
 | [04_models.ipynb](04_models.ipynb) | Compare historical baselines, linear regression and XGBoost. | [Open in Colab](https://colab.research.google.com/github/michelsonnik-crypto/NYC-TXI/blob/main/04_models.ipynb) |
+| [05_test.ipynb](05_test.ipynb) | Evaluate the final models on held-out data from January–May 2026. | [Open in Colab](https://colab.research.google.com/github/michelsonnik-crypto/NYC-TXI/blob/main/05_test.ipynb) |
 
-Notebook 01 downloads monthly [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) and writes `agg_all.parquet` under `MyDrive/NYC_wait_project`. Notebooks 02–04 read this file. Notebook 03 also writes `features.parquet` for notebook 04. The Parquet files are excluded from this repository.
+Notebook 01 downloads monthly [NYC TLC trip records](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) and writes `agg_all.parquet` under `MyDrive/NYC_wait_project`. Notebooks 02–05 read this file. Notebook 03 also writes `features.parquet` for notebooks 04 and 05. The Parquet files are excluded from this repository.
+
+Notebook 05 also loads `xgb_final.json` and `lr_final_coef.csv` from the same Drive folder. Run notebook 04 to generate both files before running the final test.
